@@ -8,6 +8,25 @@
 # testing
 /coverage
 
+# AWS IoT certs / keys (DO NOT COMMIT)
+certs/
+*.pem
+*.key
+*.crt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node / React
+node_modules/
+build/
+dist/
+.env
+.env.local
+.env.production
+
 # production
 /build
 
