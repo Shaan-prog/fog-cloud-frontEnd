@@ -76,7 +76,7 @@ function FiveHourSummary() {
       <div className="wideTop">
         <div>
           <div className="wideTitle">📊 {summary.window} — Average Readings</div>
-          <div className="wideSub">Hard-coded demo values (will be computed later)</div>
+          {/* <div className="wideSub">Hard-coded demo values (will be computed later)</div> */}
         </div>
         <div className="wideChip">5h window</div>
       </div>
@@ -182,7 +182,7 @@ export default function App() {
       <header className="header">
         <div className="headerText">
           <h1 className="heading">Critical Tool Monitoring System</h1>
-          <p className="tagline">Fog analytics running locally • Updated every second</p>
+          <p className="tagline">Fog analytics • Updated every second</p>
         </div>
 
         <div className="pulseBadge" title="Live polling indicator">
